@@ -31,7 +31,7 @@ RunAPI-generated file URLs are temporary. Download and store generated videos, m
 
 ## Language notes
 
-Use Ruby keyword arguments and the `RunApi::Omnihuman` error classes when building video jobs, Rails workers, or scripts. The available resources are `audio_to_video`, `human_identification`, and `subject_detection`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
+Use Ruby keyword arguments and the `RunApi::Core` error classes when building video jobs, Rails workers, or scripts. The available resources are `audio_to_video`, `human_identification`, and `subject_detection`. Keep `RUNAPI_API_KEY` in the environment or your secret manager; never commit API keys or callback secrets.
 
 ## Links
 
